@@ -207,12 +207,11 @@ function renderDashboard(filterQuery = '') {
 
           <p class="card-desc">${escapeHtml(s.description)}</p>
 
-          <div class="meta-row">
-            <span>📝 Đã thi: ${examCount} lượt</span>
-            ${bestLabel}
-          </div>
-
           <div class="progress-wrap">
+            <div class="meta-row">
+              <span>📝 Đã thi: ${examCount} lượt</span>
+              ${bestLabel}
+            </div>
             <div class="progress-meta">
               <span>Tiến độ ôn tập</span>
               <span>${answered} / ${total} (${pct}%)</span>

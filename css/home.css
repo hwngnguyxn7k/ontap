@@ -481,11 +481,12 @@ h1 {
   color: var(--ink-muted);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
+  margin-bottom: 10px;
 }
 
 .progress-wrap {
   margin-top: auto;
-  padding-top: 6px;
+  padding-top: 8px;
 }
 
 .progress-meta {
