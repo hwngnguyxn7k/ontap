@@ -1,0 +1,283 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <style>path,circle,rect,ellipse,polygon{vector-effect:non-scaling-stroke}</style>
+
+  <!-- BIG HERO DOODLES (1.85x – 2.35x) -->
+  <!-- Open Book -->
+  <g transform="translate(16 20) rotate(-14) scale(2.25)">
+    <path d="M2 5c4-2 9-2 13 1 4-3 9-3 13-1v16c-4-2-9-2-13 1-4-3-9-3-13-1V5z"/>
+    <path d="M15 6v16M6 10h5M6 14h4M19 10h5M20 14h4"/>
+  </g>
+
+  <!-- Graduation Cap -->
+  <g transform="translate(168 18) rotate(12) scale(2.2)">
+    <path d="M2 10l12-5 12 5-12 5-12-5z"/>
+    <path d="M6 12v5.5c0 2 3.6 3.5 8 3.5s8-1.5 8-3.5V12"/>
+    <path d="M24 11v7"/>
+  </g>
+
+  <!-- Cat -->
+  <g transform="translate(324 22) rotate(-10) scale(2.1)">
+    <path d="M4 10l2-6 4 3h4l4-3 2 6c1 4-1.5 8-8 8s-9-4-8-8z"/>
+    <circle cx="9.5" cy="12" r="0.8"/>
+    <circle cx="14.5" cy="12" r="0.8"/>
+    <path d="M11 14.5h2"/>
+  </g>
+
+  <!-- Globe -->
+  <g transform="translate(88 128) rotate(18) scale(2.25)">
+    <circle cx="12" cy="12" r="9.5"/>
+    <ellipse cx="12" cy="12" rx="4.2" ry="9.5"/>
+    <path d="M2.5 12h19"/>
+  </g>
+
+  <!-- Rocket -->
+  <g transform="translate(248 118) rotate(24) scale(2.2)">
+    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+    <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+  </g>
+
+  <!-- Trophy -->
+  <g transform="translate(18 248) rotate(-12) scale(2.15)">
+    <path d="M6 4h12v5a6 6 0 0 1-12 0V4z"/>
+    <path d="M6 6H3v2a3 3 0 0 0 3 3M18 6h3v2a3 3 0 0 1-3 3M12 15v4M8 21h8"/>
+  </g>
+
+  <!-- Atom -->
+  <g transform="translate(178 246) rotate(-18) scale(2.3)">
+    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)"/>
+    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/>
+    <circle cx="12" cy="12" r="1.5"/>
+  </g>
+
+  <!-- Backpack -->
+  <g transform="translate(334 236) rotate(14) scale(2.15)">
+    <path d="M5 10a7 7 0 0 1 14 0v9a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-9z"/>
+    <path d="M9 3h6v2H9zM8 14h8"/>
+  </g>
+
+  <!-- Headphones -->
+  <g transform="translate(92 346) rotate(-14) scale(2.15)">
+    <path d="M3 14v-2a9 9 0 0 1 18 0v2"/>
+    <rect x="2" y="13" width="4" height="7" rx="1.5"/>
+    <rect x="18" y="13" width="4" height="7" rx="1.5"/>
+  </g>
+
+  <!-- Cloud -->
+  <g transform="translate(268 352) rotate(10) scale(2.2)">
+    <path d="M7 18h10a4 4 0 0 0 .8-7.9A5.5 5.5 0 0 0 7.2 8.5 4.5 4.5 0 0 0 7 18z"/>
+  </g>
+
+  <!-- MEDIUM DOODLES (0.95x – 1.3x) -->
+  <!-- Lightbulb -->
+  <g transform="translate(116 26) rotate(16) scale(1.15)">
+    <path d="M12 3a7 7 0 0 0-4 12.7c.7.5 1 1.3 1 2.3h6c0-1 .3-1.8 1-2.3A7 7 0 0 0 12 3z"/>
+    <path d="M9.5 21h5M10 18h4M12 0v1.5M4.2 3.2l1 1M19.8 3.2l-1 1"/>
+  </g>
+
+  <!-- Glasses -->
+  <g transform="translate(254 28) rotate(-12) scale(1.25)">
+    <circle cx="7" cy="14" r="4.5"/>
+    <circle cx="19" cy="14" r="4.5"/>
+    <path d="M11.5 14a2 2 0 0 1 3 0M2.5 13.5L5 7M23.5 13.5L21 7"/>
+  </g>
+
+  <!-- Coffee Cup -->
+  <g transform="translate(24 114) rotate(-8) scale(1.15)">
+    <path d="M4 10h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-7z"/>
+    <path d="M17 12h2.5a2.5 2.5 0 0 1 0 5H17"/>
+    <path d="M8 4c0 1.5 1.5 2 1.5 3.5M12.5 3.5c0 1.5 1.5 2 1.5 3.5"/>
+  </g>
+
+  <!-- Paper Plane -->
+  <g transform="translate(178 118) rotate(-16) scale(1.15)">
+    <path d="M22 2L11 13"/>
+    <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+  </g>
+
+  <!-- Notebook -->
+  <g transform="translate(362 114) rotate(14) scale(1.18)">
+    <rect x="4" y="2" width="16" height="20" rx="2.5"/>
+    <path d="M8 2v20M11 8h6M11 12h6M11 16h4"/>
+  </g>
+
+  <!-- Umbrella -->
+  <g transform="translate(22 184) rotate(18) scale(1.2)">
+    <path d="M22 12a10 10 0 0 0-20 0h20z"/>
+    <path d="M12 12v7a2.5 2.5 0 0 1-5 0"/>
+  </g>
+
+  <!-- Camera -->
+  <g transform="translate(166 186) rotate(-12) scale(1.1)">
+    <path d="M3 8h4l2-3h6l2 3h4v11H3V8z"/>
+    <circle cx="12" cy="13.5" r="3.5"/>
+  </g>
+
+  <!-- Feather Pen -->
+  <g transform="translate(320 176) rotate(-26) scale(1.15)">
+    <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/>
+    <path d="M16 8L2 22M17.5 15H9"/>
+  </g>
+
+  <!-- Clock -->
+  <g transform="translate(116 246) rotate(10) scale(1.15)">
+    <circle cx="12" cy="12" r="9.5"/>
+    <path d="M12 7v5l3.5 2"/>
+  </g>
+
+  <!-- Pencil -->
+  <g transform="translate(274 252) rotate(38) scale(1.15)">
+    <path d="M4 20l1.5-5.5L17 3a2.1 2.1 0 0 1 3 3L8.5 17.5 4 20z"/>
+    <path d="M14.5 5.5l3 3"/>
+  </g>
+
+  <!-- Hourglass -->
+  <g transform="translate(26 348) rotate(14) scale(1.1)">
+    <path d="M6 2h12M6 22h12M7 2c0 5 5 7 5 10s-5 5-5 10M17 2c0 5-5 7-5 10s5 5 5 10"/>
+  </g>
+
+  <!-- Ruler -->
+  <g transform="translate(186 352) rotate(28) scale(1.12)">
+    <path d="M4 20L20 4l-3-3L1 17l3 3z"/>
+    <path d="M7 13l2 2M10 10l2 2M13 7l2 2"/>
+  </g>
+
+  <!-- Crescent Moon -->
+  <g transform="translate(362 344) rotate(-18) scale(1.15)">
+    <path d="M17 14.5A7.5 7.5 0 0 1 9.5 7a7.5 7.5 0 0 1 .8-3.4A8.5 8.5 0 1 0 20.4 13.7a7.5 7.5 0 0 1-3.4.8z"/>
+  </g>
+
+  <!-- TINY MICRO DOODLES (0.38x – 0.62x) -->
+  <!-- Tiny Heart 1 -->
+  <g transform="translate(88 18) rotate(-20) scale(0.45)">
+    <path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>
+  </g>
+  <!-- Tiny Star 1 -->
+  <g transform="translate(148 16) rotate(18) scale(0.46)">
+    <path d="M12 2l2.4 5.2 5.6.8-4 4 .9 5.6L12 15l-4.9 2.6.9-5.6-4-4 5.6-.8L12 2z"/>
+  </g>
+  <!-- Tiny Paperclip -->
+  <g transform="translate(234 14) rotate(36) scale(0.5)">
+    <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+  </g>
+  <!-- Tiny Crown -->
+  <g transform="translate(294 14) rotate(-12) scale(0.55)">
+    <path d="M3 18h18l-2-10-4.5 4L12 5l-2.5 7L5 8l-2 10z"/>
+  </g>
+  <!-- Tiny Leaf 1 -->
+  <g transform="translate(402 24) rotate(25) scale(0.52)">
+    <path d="M4 20C4 11 11 4 20 4c0 9-7 16-16 16z"/>
+    <path d="M4 20l9-9"/>
+  </g>
+  <!-- Tiny Bell -->
+  <g transform="translate(82 78) rotate(-14) scale(0.52)">
+    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+    <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+  </g>
+  <!-- Tiny Diamond 1 -->
+  <g transform="translate(152 82) rotate(20) scale(0.44)">
+    <path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2z"/>
+  </g>
+  <!-- Tiny Key -->
+  <g transform="translate(224 76) rotate(-30) scale(0.55)">
+    <circle cx="7.5" cy="15.5" r="4.5"/>
+    <path d="M11 12l9-9M17 6l2 2M14.5 8.5l2 2"/>
+  </g>
+  <!-- Tiny Envelope -->
+  <g transform="translate(294 82) rotate(14) scale(0.55)">
+    <rect x="2" y="5" width="20" height="14" rx="2"/>
+    <path d="M2 7l10 6 10-6"/>
+  </g>
+  <!-- Tiny Music Note -->
+  <g transform="translate(404 78) rotate(-16) scale(0.52)">
+    <path d="M9 18V5l10-2v13"/>
+    <circle cx="6.5" cy="18" r="2.5"/>
+    <circle cx="16.5" cy="16" r="2.5"/>
+  </g>
+  <!-- Tiny Star 2 -->
+  <g transform="translate(66 122) rotate(-22) scale(0.45)">
+    <path d="M12 2l2.4 5.2 5.6.8-4 4 .9 5.6L12 15l-4.9 2.6.9-5.6-4-4 5.6-.8L12 2z"/>
+  </g>
+  <!-- Tiny Flame -->
+  <g transform="translate(218 134) rotate(10) scale(0.55)">
+    <path d="M12 2c1 4-2 6-2 9a4 4 0 0 0 8 0c0-3-2-5-2-7 3 2 5 5 5 8.5a9 9 0 0 1-18 0C3 7.5 7 4 12 2z"/>
+  </g>
+  <!-- Tiny Heart 2 -->
+  <g transform="translate(324 134) rotate(18) scale(0.44)">
+    <path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>
+  </g>
+  <!-- Tiny Puzzle -->
+  <g transform="translate(408 164) rotate(-18) scale(0.52)">
+    <path d="M10 3a2 2 0 0 1 4 0h4v4a2 2 0 0 1 0 4v4h-4a2 2 0 0 1-4 0H6v-4a2 2 0 0 1 0-4V3h4z"/>
+  </g>
+  <!-- Tiny Target -->
+  <g transform="translate(78 196) rotate(12) scale(0.5)">
+    <circle cx="12" cy="12" r="9"/>
+    <circle cx="12" cy="12" r="5"/>
+    <circle cx="12" cy="12" r="1.2"/>
+  </g>
+  <!-- Tiny Bookmark -->
+  <g transform="translate(132 198) rotate(-15) scale(0.54)">
+    <path d="M5 3h14a1 1 0 0 1 1 1v17l-8-4.5L4 21V4a1 1 0 0 1 1-1z"/>
+  </g>
+  <!-- Tiny Cupcake -->
+  <g transform="translate(226 196) rotate(14) scale(0.54)">
+    <path d="M6 13h12l-1.5 8h-9L6 13z"/>
+    <path d="M5 13a3.5 3.5 0 0 1 2.5-6 4.5 4.5 0 0 1 9 0 3.5 3.5 0 0 1 2.5 6"/>
+  </g>
+  <!-- Tiny Leaf 2 -->
+  <g transform="translate(284 202) rotate(-26) scale(0.48)">
+    <path d="M4 20C4 11 11 4 20 4c0 9-7 16-16 16z"/>
+    <path d="M4 20l9-9"/>
+  </g>
+  <!-- Tiny Sticky Note -->
+  <g transform="translate(402 222) rotate(16) scale(0.54)">
+    <path d="M4 3h16v13l-5 5H4V3z"/>
+    <path d="M15 21v-5h5"/>
+  </g>
+  <!-- Tiny Magnifier -->
+  <g transform="translate(88 296) rotate(-14) scale(0.52)">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="M16.5 16.5L21 21"/>
+  </g>
+  <!-- Tiny Check Badge -->
+  <g transform="translate(148 310) rotate(12) scale(0.54)">
+    <rect x="3" y="3" width="18" height="18" rx="5"/>
+    <path d="M8 12.5l3 3 5.5-6"/>
+  </g>
+  <!-- Tiny Diamond 2 -->
+  <g transform="translate(244 306) rotate(-20) scale(0.45)">
+    <path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2z"/>
+  </g>
+  <!-- Tiny Compass -->
+  <g transform="translate(306 306) rotate(22) scale(0.55)">
+    <circle cx="12" cy="12" r="9"/>
+    <polygon points="15,9 13,13 9,15 11,11"/>
+  </g>
+  <!-- Tiny Star 3 -->
+  <g transform="translate(406 296) rotate(14) scale(0.46)">
+    <path d="M12 2l2.4 5.2 5.6.8-4 4 .9 5.6L12 15l-4.9 2.6.9-5.6-4-4 5.6-.8L12 2z"/>
+  </g>
+  <!-- Tiny Heart 3 -->
+  <g transform="translate(24 404) rotate(16) scale(0.46)">
+    <path d="M12 20s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>
+  </g>
+  <!-- Tiny Key 2 -->
+  <g transform="translate(158 402) rotate(-24) scale(0.52)">
+    <circle cx="7.5" cy="15.5" r="4.5"/>
+    <path d="M11 12l9-9M17 6l2 2"/>
+  </g>
+  <!-- Tiny Bell 2 -->
+  <g transform="translate(242 406) rotate(18) scale(0.5)">
+    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+    <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+  </g>
+  <!-- Tiny Leaf 3 -->
+  <g transform="translate(334 402) rotate(-18) scale(0.52)">
+    <path d="M4 20C4 11 11 4 20 4c0 9-7 16-16 16z"/>
+    <path d="M4 20l9-9"/>
+  </g>
+  <!-- Tiny Crown 2 -->
+  <g transform="translate(402 396) rotate(12) scale(0.52)">
+    <path d="M3 18h18l-2-10-4.5 4L12 5l-2.5 7L5 8l-2 10z"/>
+  </g>
+</svg>
