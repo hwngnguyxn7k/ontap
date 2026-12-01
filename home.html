@@ -4,74 +4,77 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hệ Thống Ôn Tập Trắc Nghiệm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./css/home.css" />
 </head>
 <body>
   <div class="container">
-    <header>
-      <div>
-        <h1>Hệ Thống Ôn Tập Trắc Nghiệm</h1>
-        <p class="subtitle">Chọn môn học để bắt đầu ôn tập theo chương hoặc thi thử bấm giờ</p>
-      </div>
-      <button class="theme-btn" id="theme-toggle" type="button">🌙 Chế độ tối</button>
-    </header>
-
-    <!-- Widget Ngày giờ & Thời tiết TP.HCM -->
-    <section class="info-bar" aria-label="Thông tin ngày giờ và thời tiết">
-      <div class="date-time-box">
-        <div class="today-text" id="today-date">Hôm nay là ...</div>
-        <div class="clock-row">
-          <span class="clock-time" id="clock-time">--:--:--</span>
-          <span class="greeting" id="greeting-text"></span>
+    <!-- Top Header -->
+    <header class="site-header">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true">ÔT</div>
+        <div>
+          <h1>Ôn Tập Trắc Nghiệm</h1>
+          <p class="subtitle">Không gian ôn tập nhẹ mắt, tập trung theo chương và thi thử bấm giờ.</p>
         </div>
       </div>
-      <div class="weather-box" id="weather-box" title="Thời tiết hiện tại tại TP. Hồ Chí Minh (cập nhật tự động)">
-        <div class="weather-icon" id="weather-icon">⛅</div>
-        <div class="weather-details">
-          <div class="weather-main">
-            <span class="weather-temp" id="weather-temp">--°C</span>
-            <span class="weather-city">TP. Hồ Chí Minh</span>
+      <div class="header-actions">
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Chuyển chế độ sáng hoặc tối">
+          🌙 Chế độ tối
+        </button>
+      </div>
+    </header>
+
+    <!-- Study Desk Bar: Date, Clock & Weather -->
+    <section class="desk-strip" aria-label="Thông tin thời gian và thời tiết">
+      <div class="desk-main">
+        <div class="date-time-box">
+          <div class="today-text" id="today-date">Hôm nay là ...</div>
+          <div class="clock-row">
+            <span class="clock-time" id="clock-time">--:--:--</span>
+            <span class="greeting" id="greeting-text"></span>
           </div>
-          <div class="weather-desc" id="weather-desc">Đang tải thời tiết...</div>
+        </div>
+
+        <div class="weather-box" id="weather-box" title="Thời tiết hiện tại tại TP. Hồ Chí Minh (tự động cập nhật)">
+          <div class="weather-icon" id="weather-icon">⛅</div>
+          <div class="weather-details">
+            <div class="weather-main">
+              <span class="weather-temp" id="weather-temp">--°C</span>
+              <span class="weather-city">TP. Hồ Chí Minh</span>
+            </div>
+            <div class="weather-desc" id="weather-desc">Đang tải thời tiết...</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <div class="grid">
-      <a class="card" href="./triet.html">
-        <span class="badge triet">300 câu hỏi</span>
-        <h2>Triết Học Mác – Lênin</h2>
-        <p>Ngân hàng 300 câu hỏi trắc nghiệm gồm Đề cương gốc và 4 phần bổ sung, hỗ trợ luyện câu sai, đánh dấu sao và thi thử 40 câu.</p>
-        <div class="meta-row">
-          <span id="triet-exams">📝 Đã thi: 0 lượt</span>
+    <!-- Subject Section Header & Search -->
+    <section class="subjects-section" aria-label="Danh sách môn học">
+      <div class="section-bar">
+        <h2 class="section-title">Danh sách môn học</h2>
+        <div class="search-wrap">
+          <input
+            id="subject-search"
+            type="search"
+            placeholder="Tìm môn học hoặc chuyên đề..."
+            autocomplete="off"
+            aria-label="Tìm môn học"
+          />
         </div>
-        <div class="progress-wrap">
-          <div class="progress-meta"><span>Tiến độ ôn tập</span><span id="triet-stat">0 / 300 (0%)</span></div>
-          <div class="bar"><div class="fill triet" id="triet-bar" style="width:0%"></div></div>
-        </div>
-        <div class="cta">Vào ôn tập Triết học →</div>
-      </a>
+      </div>
 
-      <a class="card pl-card" href="./pl-shtt.html">
-        <span class="badge pl">239 câu hỏi • 10 phần</span>
-        <h2>Pháp Luật Đại Cương &amp; SHTT</h2>
-        <p>Đầy đủ 10 phần: Nhà nước &amp; Pháp luật, Hiến pháp, Hành chính, Hình sự, Dân sự, HNGĐ, Lao động, Sở hữu trí tuệ, Thương mại, Đất đai.</p>
-        <div class="meta-row">
-          <span id="pl-exams">📝 Đã thi: 0 lượt</span>
-        </div>
-        <div class="progress-wrap">
-          <div class="progress-meta"><span>Tiến độ ôn tập</span><span id="pl-stat">0 / 239 (0%)</span></div>
-          <div class="bar"><div class="fill pl" id="pl-bar" style="width:0%"></div></div>
-        </div>
-        <div class="cta">Vào ôn tập Pháp luật &amp; SHTT →</div>
-      </a>
-    </div>
+      <div class="grid" id="subject-grid"></div>
+    </section>
 
-    <footer>
-      Tiến độ ôn tập và lịch sử thi thử của từng môn được lưu riêng biệt trên trình duyệt hiện tại.
+    <footer class="site-footer">
+      <p>Tiến độ ôn tập và lịch sử thi thử của từng môn được lưu riêng biệt trên trình duyệt hiện tại.</p>
     </footer>
   </div>
 
+  <script src="./js/subjects.js"></script>
   <script src="./js/home.js"></script>
 </body>
 </html>
