@@ -203,14 +203,14 @@ h1 {
 
 .clock-row {
   display: flex;
-  align-items: baseline;
-  gap: 12px;
+  align-items: center;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
 .clock-time {
   display: inline-block;
-  min-width: 142px;
+  width: 126px;
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 1.55rem;
   font-weight: 700;
@@ -219,6 +219,13 @@ h1 {
   font-feature-settings: "tnum" 1;
   color: var(--primary);
   line-height: 1.1;
+}
+
+.clock-sep {
+  width: 1px;
+  height: 18px;
+  background: var(--border-strong);
+  flex-shrink: 0;
 }
 
 .greeting {
