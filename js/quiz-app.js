@@ -1,6 +1,6 @@
 // =========================================================================
 // 1. KHỞI TẠO DỮ LIỆU CHUNG (ĐỌC TỪ FILE DATA CỦA TỪNG MÔN)
-// Yêu cầu nạp file dữ liệu môn học (triet-data.js hoặc pl-shtt-data.js) trước file này.
+// Yêu cầu nạp file dữ liệu môn học (ví dụ: pl-shtt-data.js) trước file này.
 // =========================================================================
 
 // Chuyển đổi dữ liệu gọn sang mảng đối tượng chuẩn để xử lý nhanh
@@ -494,7 +494,7 @@ const CAT_IMAGE_SRC = './meo.jpg';
     }, { passive: true });
 
     // =========================================================================
-    // 6. CHẾ ĐỘ ÔN TẬP (300 CÂU)
+    // 6. CHẾ ĐỘ ÔN TẬP
     // =========================================================================
     function escapeHtml(str) {
       return String(str)

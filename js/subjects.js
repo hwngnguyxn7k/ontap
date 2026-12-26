@@ -2,26 +2,10 @@
  * Danh sách các môn học hiển thị trên trang chủ (home.html).
  * Để thêm môn học mới sau này:
  * 1. Tạo file dữ liệu câu hỏi trong ./js/data/<mon>-data.js
- * 2. Tạo file HTML tương ứng (nhân bản từ triet.html hoặc pl-shtt.html)
+ * 2. Tạo file HTML tương ứng (nhân bản từ pl-shtt.html)
  * 3. Thêm 1 object mới vào mảng SUBJECTS bên dưới.
  */
 window.SUBJECTS = [
-  {
-    id: 'triet',
-    code: 'MLN',
-    title: 'Triết Học Mác – Lênin',
-    subtitle: 'Đề cương gốc & 4 phần bổ sung',
-    description:
-      'Ngân hàng câu hỏi trắc nghiệm theo từng chương, hỗ trợ lọc câu sai, đánh dấu sao và thi thử bấm giờ.',
-    href: './triet.html',
-    totalQuestions: 300,
-    partsCount: 5,
-    examLabel: '40 câu • 60 phút',
-    practiceKey: 'triet_hoc_300_practice_v2',
-    historyKey: 'triet_hoc_300_exam_history_v2',
-    tone: 'ocean',
-    tags: ['Đề cương gốc', '4 phần bổ sung']
-  },
   {
     id: 'pl-shtt',
     code: 'PL & SHTT',
